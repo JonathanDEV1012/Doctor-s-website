@@ -1,4 +1,4 @@
-// Available appoinment
+// Available Appoinment
 import { format } from "date-fns";
 import React, { useState } from "react";
 import { useEffect } from "react";
